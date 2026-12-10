@@ -1,10 +1,10 @@
 # AI Governance Portfolio
 
-A practical, simulated case study showing how an AI recruitment assistant could be governed. This portfolio is a learning project, not evidence of a real deployment or professional engagement.
+A practical, simulated case study showing how an AI recruitment assistant could be governed. This portfolio piece is a practical learning project, and the employer sample is not a real case but just set up specifically for this project.
 
 ## Scenario
 
-A fictional organisation uses an AI assistant to screen CVs and recommend candidates for shortlisting. The system can affect applicants' access to employment, so the portfolio examines risk, accountability, privacy, fairness and meaningful human oversight.
+A fictional organisation uses an AI assistant to screen CV's and recommend candidates for shortlisting. The system can affect applicants' access to employment, so the portfolio examines risk, accountability, privacy, fairness and meaningful human oversight.
 
 ## Portfolio artefacts
 
